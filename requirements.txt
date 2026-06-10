@@ -1,0 +1,39 @@
+# =============================================================================
+# GeCo-SRT dependencies
+#
+# Install order (see README.md):
+#   1. Create a Python environment (Python 3.9+)
+#   2. Install PyTorch
+#   3. Install ManiSkill and its dependencies
+#   4. pip install -r requirements.txt
+#
+# Note: ManiSkill requires numpy<2 and gymnasium==0.29.1.
+# =============================================================================
+
+# --- Core deep learning ---
+torch>=2.0.0
+torchvision>=0.15.0
+diffusers>=0.25.0
+einops>=0.4.0
+
+# --- Data & training utilities ---
+numpy>=1.22,<2.0.0
+h5py>=3.8.0
+tyro>=0.8.5
+tensorboard>=2.14.0
+tqdm>=4.65.0
+
+# --- Point cloud & visualization ---
+open3d>=0.17.0
+
+# --- Simulation evaluation (also required by ManiSkill) ---
+gymnasium==0.29.1
+imageio>=2.31.0
+imageio-ffmpeg>=0.4.8
+
+# --- ManiSkill (install separately before this file; see README) ---
+# mani-skill>=3.0.0b21
+# ManiSkill will additionally pull in:
+#   sapien, scipy, dacite, pyyaml, GitPython, tabulate,
+#   transforms3d, trimesh, mplib, fast_kinematics, pytorch_kinematics,
+#   huggingface_hub, pynvml, IPython
